@@ -1,4 +1,4 @@
-# My Profile App - Tugas 4 PAM ✨
+# My Profile App - Tugas 3 PAM ✨
 
 Aplikasi profil pribadi sederhana yang dibangun menggunakan **Compose Multiplatform**. Aplikasi ini dirancang dengan estetika pastel pink yang bersih dan modern sesuai dengan instruksi tugas.
 
@@ -19,8 +19,8 @@ Proyek ini memenuhi kriteria pengembangan aplikasi profil dengan fitur:
 Berikut adalah tampilan aplikasi "My Profile App":
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/d09998ca-d5b7-4f78-b67f-663a3dde8fe3" width="350" title="Profile View">
-</p>
+  <img width="334" height="712" alt="Screenshot 2026-04-23 142003" src="https://github.com/user-attachments/assets/d9e4939b-e714-455f-8ddd-df9ee0d434a9" />
+
 
 ## ✨ Fitur Utama
 - **Modern & Cute UI**: Desain antarmuka menggunakan tema warna Pastel Pink.
